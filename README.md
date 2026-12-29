@@ -18,6 +18,10 @@ The Excel project used 2,484 sold properties from 5,000 listings. The same 14 pr
 
 Adding the other 13 predictors improved explained variation in sale price by only **0.064 percentage points**. The asking price already contains much of the information associated with the eventual sale price in this sample.
 
+## Regression Analysis Visualization
+
+![Regression Model Comparison](analysis.png)
+
 ## Modeling choices
 
 - Excluded sale-to-list ratio because calculating it requires the sale price.
